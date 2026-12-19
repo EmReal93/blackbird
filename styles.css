@@ -1,0 +1,50 @@
+*{
+	color:whitesmoke;
+	margin:0;
+}
+.background-image{
+	background-image:url("img/blackbird1.png");
+		background-size:58%;
+}
+	body{
+		background-image:linear-gradient(to right,#FA3B00,#E03400,#BA2B00,#7A1D00,#3B0E00);
+		text-align: center;
+		font-family:papyrus,fantasy;
+	}
+
+	#poem{
+		width:400px;
+		margin:30px auto;
+		font-size:20px;
+		background-color:black;
+		border:5px double whitesmoke;
+		border-radius:50px;
+	}
+
+	#wrapper{
+		padding:20px;
+		width:1000px;
+		margin:10px auto;
+	}
+
+	.stanza{
+		width:auto;
+		padding:10px;
+		margin:10px;
+		font-size:20px;
+	}
+
+	a:link, a:visited{
+			color:whitesmoke;
+			text-decoration:none;
+		}
+
+	a:hover, a:focus{
+		color:darkred;
+		text-decoration:none;
+	}
+
+	#img1{
+		border-radius:50px;
+		border:5px double whitesmoke;
+	}
